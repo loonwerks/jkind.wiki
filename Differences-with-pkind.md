@@ -1,3 +1,5 @@
+There are many differences between JKind and pkind. Here we highlight only the major differences which might cause problems when switching between the two.
+
 Behavioral Differences
 ----------------------
 * The JKind base process always starts at k=1, and thus always return minimal length counter-examples
