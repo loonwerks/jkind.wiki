@@ -1,10 +1,13 @@
 Behavioral Differences
 ----------------------
-* In JKind, the base process always starts at k=1, and thus always return minimal length counter-examples
+* The JKind base process always starts at k=1, and thus always return minimal length counter-examples
 * In JKind, invariant generation is enabled by default
+* JKind ignores the --%MAIN annotation and always treats the last node in a file as the main one
+* JKind has full support for multiple nodes in a Lustre file
 
 JKind Limitations
 -----------------
+* JKind invariant generation is very limited
 * JKind does not support abstraction or path compression
 * JKind does not perform any inlining
 * JKind does not perform termination checking
