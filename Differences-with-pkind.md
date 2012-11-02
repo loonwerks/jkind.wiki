@@ -4,7 +4,7 @@ Behavioral Differences
 * In JKind, invariant generation is enabled by default
 * JKind ignores the --%MAIN annotation and always treats the last node in a file as the main one
 * JKind has full support for multiple nodes in a Lustre file
-* Individual slicing for counterexamples, thus properties are not grouped together in the XML file
+* JKind slices counterexamples based on each property's cone of influence, thus properties are not grouped together in the XML file
 
 JKind Limitations
 -----------------
