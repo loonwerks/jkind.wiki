@@ -7,6 +7,7 @@ Behavioral Differences
 * JKind ignores the --%MAIN annotation and always treats the last node in a file as the main one
 * JKind has full support for multiple nodes in a Lustre file
 * JKind slices counterexamples based on each property's cone of influence, thus properties are not grouped together in the XML file
+* JKind supports assertions in the main node (assertions in subnodes are ignored, though in the future they may be treated as proposed invariants)
 
 JKind Limitations
 -----------------
@@ -17,9 +18,3 @@ JKind Limitations
 * JKind does not support abstraction or path compression
 * JKind does not perform any inlining
 * JKind does not perform termination checking
-
-Future Differences
-------------------
-The following features are planned for JKind and will cause its behavior to differ from pkind.
-
-* Support for assertions (in the main node)
