@@ -11,8 +11,7 @@ Behavioral Differences
 
 JKind Limitations
 -----------------
-* JKind invariant generation is very limited
-* JKind does not use subrange information
+* JKind invariant generation is more limited than in pkind
 * JKind does not produce inductive counter-examples, but this should be easy to add when requested
 * JKind only supports Yices as a back-end solver. Other solvers will be added by request
 * JKind does not support abstraction or path compression
