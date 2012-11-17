@@ -2,7 +2,8 @@ There are many differences between JKind and pkind. Here we highlight only the m
 
 Behavioral Differences
 ----------------------
-* The JKind base process always starts at k=1, and thus always return minimal length counter-examples
+* The JKind base process always starts at k=1, and thus always returns minimal length counter-examples
+* The JKind inductive process starts at k=0, and thus catches properties which are direct consequences of the transition relation
 * In JKind, invariant generation is enabled by default
 * JKind ignores the --%MAIN annotation and always treats the last node in a file as the main one
 * JKind has full support for multiple nodes in a Lustre file
