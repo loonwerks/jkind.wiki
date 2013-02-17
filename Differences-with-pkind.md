@@ -7,14 +7,12 @@ Behavioral Differences
 * In JKind, invariant generation is enabled by default
 * JKind ignores the --%MAIN annotation and always treats the last node in a file as the main one
 * JKind has full support for multiple nodes in a Lustre file
-* JKind slices counterexamples based on each property's cone of influence, thus properties are not grouped together in the XML file
+* JKind slices counterexamples based on each property's cone of influence, thus properties are never grouped together in the XML file
 * JKind supports assertions in the main node (assertions in subnodes are ignored, though in the future they may be treated as proposed invariants)
 
 JKind Limitations
 -----------------
 * JKind invariant generation is more limited than in pkind
-* JKind does not produce inductive counter-examples, but this should be easy to add when requested
 * JKind only supports Yices as a back-end solver. Other solvers will be added by request
-* JKind does not support abstraction or path compression
+* JKind does not support abstraction, path compression, or termination checking
 * JKind does not perform any inlining
-* JKind does not perform termination checking
