@@ -13,6 +13,5 @@ Behavioral Differences
 JKind Limitations
 -----------------
 * JKind invariant generation is more limited than in pkind
-* JKind only supports Yices as a back-end solver. Other solvers will be added by request
 * JKind does not support abstraction, path compression, or termination checking
 * JKind does not perform any inlining
