@@ -5,8 +5,8 @@ Behavioral Differences
 * The JKind base process always starts at k=1, and thus always returns minimal length counter-examples
 * The JKind inductive process starts at k=0, and thus catches properties which are direct consequences of the transition relation
 * In JKind, invariant generation is enabled by default
-* JKind ignores the --%MAIN annotation and always treats the last node in a file as the main one
 * JKind has full support for multiple nodes in a Lustre file
+* JKind has record support
 * JKind slices counterexamples based on each property's cone of influence, thus properties are never grouped together in the XML file
 * JKind supports assertions in the main node (assertions in subnodes are ignored, though in the future they may be treated as proposed invariants)
 
